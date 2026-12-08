@@ -1,0 +1,21 @@
+# Progreso
+
+## Hito de ingeniería impulsada por IA
+
+- `BRIEFING.md` y `company-choice.md` establecen el contexto de Brasaland y el alcance inicial de Operaciones y Compras.
+- El banco de memoria describe el negocio y el uso previsto de los directorios del monorepo.
+- `AGENTS.md` documenta las lecturas iniciales, el flujo anterior al commit y los cambios que requieren confirmación.
+- La regla de abastecimiento y la skill de revisión documentan cómo comprobar la trazabilidad de las propuestas de reposición.
+
+## Revisión de la skill con datos ficticios
+
+- La propuesta informa 6 kg de existencia y una meta de 14 kg para el mismo local e ingrediente. Incluye fuente, fecha, período de ventas y una regla que calcula la diferencia. El cálculo da 8 kg y el dictamen es `lista para revisión` por Operaciones.
+- La segunda propuesta combina 6 kg de existencia con una meta informada en cajas, sin factor de conversión. El dictamen es `requiere datos`. Operaciones debe aclarar la equivalencia antes de revisar cantidades.
+
+## Próximos pasos
+
+1. Definir datos de prueba de ventas e inventario por local e ingrediente.
+2. Acordar las unidades, la vigencia de las existencias y los criterios de reposición con Operaciones y Compras.
+3. Diseñar el primer flujo entre la API y el backoffice en la entrega correspondiente.
+
+[Flujo de trabajo](../AGENTS.md) · [Skill de revisión](../.agents/skills/revisar-propuesta-reposicion/SKILL.md)
