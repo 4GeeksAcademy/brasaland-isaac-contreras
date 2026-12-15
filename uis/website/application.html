@@ -23,9 +23,9 @@
         <a href="index.html#inicio" class="py-2 hover:text-chile aria-[current]:text-chile">Inicio</a>
         <a href="index.html#menu" class="py-2 hover:text-chile aria-[current]:text-chile">Menú</a>
         <a href="index.html#historia" class="py-2 hover:text-chile aria-[current]:text-chile">Nuestra historia</a>
-        <a href="index.html#contacto" class="py-2 hover:text-chile aria-[current]:text-chile">Contacto</a>
+        <a href="#contacto" class="py-2 hover:text-chile aria-[current]:text-chile">Contacto</a>
       </nav>
-      <a href="application.html" class="inline-flex min-h-12 items-center justify-center gap-2.5 rounded-full bg-chile px-6 font-bold text-white transition-colors hover:bg-red-800 max-sm:ml-auto max-sm:min-h-10 max-sm:gap-1.5 max-sm:px-3 max-sm:text-sm whitespace-nowrap max-[420px]:px-2.5 max-[420px]:text-xs max-[380px]:[&_svg]:hidden"><svg aria-hidden="true" class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18v4H3zM5 12v9h14v-9M12 8v13M12 8C2 9 4 1 8 3q2 0 4 5c10 1 8-7 4-5q-2 0-4 5"/></svg> Brasa Points</a>
+      <a href="#registro" aria-current="page" class="inline-flex min-h-12 items-center justify-center gap-2.5 rounded-full bg-chile px-6 font-bold text-white transition-colors hover:bg-red-800 max-sm:ml-auto max-sm:min-h-10 max-sm:gap-1.5 max-sm:px-3 max-sm:text-sm whitespace-nowrap max-[420px]:px-2.5 max-[420px]:text-xs max-[380px]:[&_svg]:hidden"><svg aria-hidden="true" class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18v4H3zM5 12v9h14v-9M12 8v13M12 8C2 9 4 1 8 3q2 0 4 5c10 1 8-7 4-5q-2 0-4 5"/></svg> Brasa Points</a>
     </div>
   </header>
   <main id="contenido" class="mx-auto w-[88%] max-w-7xl grid items-start gap-8 py-8 lg:grid-cols-[.8fr_1.2fr] lg:gap-16 lg:py-14">
@@ -37,9 +37,9 @@
       <p class="mt-4 max-w-sm leading-relaxed">Suma sellos en tus visitas y descubre recompensas en tu restaurante favorito.</p>
     </section>
     <div>
-      <h2 class="font-display text-3xl uppercase">Tu registro</h2>
+      <h2 id="titulo-registro" class="font-display text-3xl uppercase">Tu registro</h2>
       <p id="ayuda" class="mt-2 text-stone-700">Todos los campos son obligatorios. Esta demo valida tus datos sin enviarlos ni guardarlos.</p>
-      <form id="registro" class="mt-7 space-y-7" aria-describedby="ayuda" method="dialog">
+      <form id="registro" class="mt-7 space-y-7" aria-labelledby="titulo-registro" aria-describedby="ayuda" method="dialog">
         <fieldset>
           <legend class="mb-4 text-xl font-bold">Datos personales</legend>
           <div class="grid gap-5 sm:grid-cols-2">
@@ -90,9 +90,9 @@
     <div class="mx-auto w-[88%] max-w-7xl flex flex-wrap items-center justify-between gap-6">
       <a class="flex items-center gap-1 font-logo text-[1.8rem] tracking-tight sm:text-4xl" href="index.html" aria-label="Brasaland, inicio"><img src="assets/llama.svg" alt="" width="38" height="45" class="w-8 sm:w-10">Brasaland</a>
       <address class="not-italic">
-        <strong>Contacto</strong>
-        <p>Medellín, Colombia · Miami, Florida</p>
-        <a class="underline underline-offset-4" href="mailto:hola@brasaland.example">hola@brasaland.example</a>
+        <strong>Contacto en restaurante</strong>
+        <p>Consulta al equipo de tu local sobre el menú y Brasa Points.</p>
+        <p>Sede en Medellín, Colombia · Oficina en Miami, Florida</p>
       </address>
       <a class="inline-flex items-center gap-2 font-bold" href="#inicio">Volver arriba <svg aria-hidden="true" class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
     </div>

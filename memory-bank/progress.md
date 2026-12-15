@@ -26,3 +26,10 @@
 - El briefing no enumera campos ni IDs de local. La [guía del sitio](../uis/website/README.md) documenta los cinco campos propuestos y los contenidos de ejemplo pendientes de confirmación.
 - Se verificaron las reglas con Node, la navegación móvil, el carrusel y su diálogo, las dos regiones, el cambio de indicativo, los errores, el envío simulado y la limpieza en Chrome.
 - Lighthouse local en modo móvil registró 92 en rendimiento para la portada y 98 para el formulario. Ambas páginas obtuvieron 100 en accesibilidad, buenas prácticas y SEO.
+
+### Correcciones tras revisar el registro
+
+- Brasa Points y Contacto usan anclas dentro del registro. Al pulsarlos se conservan los cinco campos sin almacenar información en el navegador.
+- Se validan los separadores del nombre y la agrupación del teléfono antes de eliminar los signos. Se añadieron tres pruebas de regresión.
+- La web indica atención en restaurante y menciona el centro de Medellín y Miami. Quedan pendientes de confirmación las direcciones y los canales digitales oficiales.
+- Pasaron las 10 pruebas de Node y la compilación de Tailwind. En el navegador se verificaron la conservación de los datos, los errores, el cambio de región, el éxito y la limpieza. La nueva auditoría local de Lighthouse mantuvo las puntuaciones anteriores.

@@ -4,8 +4,9 @@ function validate(field, rawValue, market) {
   switch (field) {
     case 'nombre':
       if (!value) return 'Escribe tu nombre.';
-      if (value.length > 80 || !/^\p{L}[\p{L}\p{M}]*(?:[ ’'\-]+[\p{L}\p{M}]+)*$/u.test(value))
-        return 'Usa letras, espacios, apóstrofos o guiones, hasta 80 caracteres.';
+      if (value.length > 80) return 'Escribe un nombre de hasta 80 caracteres.';
+      if (!/^\p{L}[\p{L}\p{M}]*(?:[ ’'-]\p{L}[\p{L}\p{M}]*)*$/u.test(value))
+        return 'Usa letras y un solo espacio, apóstrofo o guion entre las partes del nombre.';
       return (value.match(/\p{L}/gu) || []).length >= 2 ? '' : 'Escribe al menos dos letras.';
     case 'email': {
       if (!value) return 'Escribe tu correo electrónico.';
@@ -21,13 +22,21 @@ function validate(field, rawValue, market) {
       return ['CO', 'US-FL'].includes(value) ? '' : 'Elige Colombia o Florida.';
     case 'telefono': {
       if (!value) return 'Escribe tu teléfono.';
+      if (!['CO', 'US-FL'].includes(market)) return 'Primero elige la región de tu restaurante.';
       const prefix = market === 'CO' ? '+57' : '+1';
-      const number = value.replace(/[\s().-]/g, '');
-      if (!/^\+?\d+$/.test(number)) return 'Usa números y, si quieres, el indicativo internacional.';
-      if (!market) return 'Primero elige la región de tu restaurante.';
-      if (number.startsWith('+') && !number.startsWith(prefix)) return 'El indicativo de esta región es ' + prefix + '.';
-      const local = number.startsWith(prefix) ? number.slice(prefix.length) : number;
-      if (!/^\d{10}$/.test(local)) return 'Escribe 10 dígitos, con o sin ' + prefix + '.';
+      if (value.startsWith('+') && !value.startsWith(prefix)) return 'El indicativo de esta región es ' + prefix + '.';
+      const national = value.startsWith(prefix) ? value.slice(prefix.length).replace(/^ /, '') : value;
+      // Comprobar la agrupación antes de quitar signos evita ocultar paréntesis o guiones sobrantes.
+      const formats = [
+        /^\d{10}$/,
+        /^\d{3}([.-])\d{3}\1\d{4}$/,
+        /^(?:\d{3} |\(\d{3}\) ?)\d{3}(?:[ -]\d{4}| \d{2} \d{2})$/
+      ];
+      if (!formats.some(format => format.test(national))) {
+        const example = market === 'CO' ? '+57 300 555 0123' : '+1 (305) 555-0123';
+        return 'Escribe 10 dígitos seguidos o usa un formato como ' + example + '.';
+      }
+      const local = national.replace(/\D/g, '');
       if (market === 'CO' && !/^(3|60)/.test(local)) return 'El número colombiano debe empezar por 3 o 60.';
       if (market === 'US-FL' && !/^[2-9]\d{2}[2-9]/.test(local)) return 'Revisa el código de área y el prefijo de EE. UU.';
       return '';

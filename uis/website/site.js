@@ -8,7 +8,9 @@ function setMenu(open) {
 }
 
 toggle.addEventListener('click', () => setMenu(toggle.getAttribute('aria-expanded') !== 'true'));
-navigation.addEventListener('click', () => setMenu(false));
+document.querySelector('header').addEventListener('click', event => {
+  if (event.target.closest('a')) setMenu(false);
+});
 document.addEventListener('keydown', event => {
   if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
     setMenu(false);

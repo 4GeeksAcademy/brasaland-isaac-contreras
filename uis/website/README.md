@@ -29,13 +29,13 @@ El [briefing](../../BRIEFING.md) especifica Brasa Points, Colombia y Florida. No
 
 | Campo | Regla propuesta |
 | --- | --- |
-| `nombre` | Entre 2 y 80 caracteres, con al menos dos letras. Admite tildes y nombres compuestos. |
+| `nombre` | Entre 2 y 80 caracteres, con al menos dos letras. Admite tildes y un espacio, guion o apóstrofo entre partes del nombre. |
 | `email` | Dirección con usuario y dominio con extensión. |
 | `mercado` | Colombia (`CO`) o Florida (`US-FL`). |
-| `telefono` | Diez dígitos nacionales. Admite el indicativo +57 o +1 de la región seleccionada. La comprobación es de formato. |
+| `telefono` | Diez dígitos nacionales. Admite el indicativo +57 o +1 de la región seleccionada. Se verifica la agrupación antes de quitar separadores. Se admiten, por ejemplo, 300 555 01 23 y (305) 555-0123. |
 | `preferencia` | Uno de los platos de ejemplo, identificado por `clasica`, `corte`, `pollo` o `costillas`. |
 
-Antes de un lanzamiento comercial se deben confirmar estos campos con Marketing, sustituir el correo de ejemplo y las búsquedas de mapas por canales y ubicaciones oficiales, y validar el menú y las recompensas.
+El pie de página ofrece atención en restaurante. Se mencionan el centro de Medellín y Miami, las dos ubicaciones que cita el briefing. Faltan las direcciones exactas y los canales digitales oficiales. Antes del lanzamiento comercial, confirmar esos datos, los campos, el menú y las recompensas con Marketing.
 
 ## Prueba manual
 
@@ -43,3 +43,5 @@ Antes de un lanzamiento comercial se deben confirmar estos campos con Marketing,
 2. En Brasa Points pulsa el botón de registro con los campos vacíos. El primer campo recibe el foco y cada error se explica junto al control.
 3. Prueba con Ana Pérez, ana@example.com, Colombia, +57 300 555 0123 y La Clásica. Comprueba el mensaje de simulación.
 4. Cambia a Florida. Corrige el indicativo y el número con +1 305 555 0123. Repite el registro y pulsa Limpiar.
+5. Completa los cinco campos y pulsa Brasa Points y Contacto en la cabecera del registro. Ambos enlaces deben conservar los datos en la misma página.
+6. Prueba con `A----B` y `(30))5-(5550.123` en Florida. Deben aparecer dos errores y bloquearse el registro hasta corregirlos.
