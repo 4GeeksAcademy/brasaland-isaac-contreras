@@ -14,3 +14,9 @@ Antes de agregar código, consulta el README del directorio correspondiente. El 
 La iteración inicial separará el cálculo de cantidades y costos de la explicación que genere el agente. Los formatos de los puntos de venta de ambos países, las unidades de compra, la vigencia del stock y la disponibilidad de recetas siguen pendientes de validación.
 
 [Guía de la plantilla](../README.es.md) · [Interfaces](../uis/README.md) · [Servicios](../services/README.md)
+
+## Web pública
+
+[El sitio de Brasaland](../uis/website/README.md) usa HTML semántico, Tailwind CSS 4 compilado y JavaScript sin frameworks. Se sirve desde `uis/website/` en el puerto 3000. El formulario valida en el navegador y simula el alta en Brasa Points. No hay persistencia ni conexión con el CRM.
+
+El idioma base es español. El catálogo de `validation.js` filtra ciudades por país y sedes por ciudad. El país también determina el indicativo del teléfono. La edad se calcula con la fecha local y se aceptan 18 años cumplidos según la [versión inglesa del hito](https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/main/content/contexts/01-web-fundamentals/brasaland-BRIEFING.en.md). La ubicación favorita, las preferencias alimentarias y el consentimiento para ofertas son opcionales.
