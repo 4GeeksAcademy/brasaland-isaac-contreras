@@ -21,27 +21,32 @@ npm run build
 npm test
 ```
 
-El diseño usa utilidades de Tailwind CSS 4. En [input.css](input.css) se declaran las fuentes y los colores de marca. Actualiza [styles.css](styles.css) con el comando de compilación después de cambiar clases. Las fuentes Anton, Lilita One y DM Sans se distribuyen con sus licencias en [assets](assets/). Las imágenes de comida se generaron para este prototipo con Imagegen.
+El diseño usa utilidades de Tailwind CSS 4. En [input.css](input.css) se declaran las fuentes y los colores de marca. Actualiza [styles.css](styles.css) con el comando de compilación después de cambiar clases. Las fuentes Anton, Lilita One y DM Sans se distribuyen con sus licencias en [assets](assets/). Las imágenes de cocina y comida se generaron para este prototipo con Imagegen.
 
-## Alcance y decisiones
+## Alcance del Hito 1
 
-El [briefing](../../BRIEFING.md) especifica Brasa Points, Colombia y Florida. No define un formulario, identificadores de sucursales, un catálogo de platos ni datos de contacto públicos. La propuesta para este hito usa cinco campos obligatorios.
+El [briefing general](../../BRIEFING.md) aporta la historia de la empresa. El [briefing de Brasaland para el Hito 1](https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/main/content/contexts/01-web-fundamentals/brasaland-BRIEFING.es.md) define la portada, los contactos del caso académico, los beneficios, los 14 restaurantes y los once campos. Los platos y fotos son ilustrativos. El idioma base es el español.
 
-| Campo | Regla propuesta |
+| Campo | Comportamiento |
 | --- | --- |
-| `nombre` | Entre 2 y 80 caracteres, con al menos dos letras. Admite tildes y un espacio, guion o apóstrofo entre partes del nombre. |
-| `email` | Dirección con usuario y dominio con extensión. |
-| `mercado` | Colombia (`CO`) o Florida (`US-FL`). |
-| `telefono` | Diez dígitos nacionales. Admite el indicativo +57 o +1 de la región seleccionada. Se verifica la agrupación antes de quitar separadores. Se admiten, por ejemplo, 300 555 01 23 y (305) 555-0123. |
-| `preferencia` | Uno de los platos de ejemplo, identificado por `clasica`, `corte`, `pollo` o `costillas`. |
-
-El pie de página ofrece atención en restaurante. Se mencionan el centro de Medellín y Miami, las dos ubicaciones que cita el briefing. Faltan las direcciones exactas y los canales digitales oficiales. Antes del lanzamiento comercial, confirmar esos datos, los campos, el menú y las recompensas con Marketing.
+| Nombre completo | Nombre y apellido. Permite tildes, apóstrofos y guiones. |
+| Email | Dirección válida con usuario y dominio. |
+| Teléfono | Indicativo obligatorio +57 o +1, según el país, y diez dígitos nacionales. |
+| Fecha de nacimiento | Fecha válida. Se admiten 18 años cumplidos según la [versión inglesa](https://github.com/4GeeksAcademy/ai-engineering-syllabus/blob/main/content/contexts/01-web-fundamentals/brasaland-BRIEFING.en.md) del hito. |
+| País | Colombia o Estados Unidos. |
+| Ciudad | Medellín, Bogotá y Cali en Colombia. Miami y Orlando en Estados Unidos. |
+| Ubicación favorita | Opcional. Sedes filtradas según la ciudad y el país. |
+| Preferencias alimentarias | Opcionales. Sin restricciones excluye las demás opciones. |
+| ¿Cómo nos conociste? | Uno de los cinco canales del briefing. |
+| Términos del programa | Aceptación obligatoria para simular el registro. |
+| Ofertas por email | Opcional y sin marcar por defecto. |
 
 ## Prueba manual
 
-1. Usa Tab para recorrer la navegación y abre el detalle de un plato con Enter. Cierra el diálogo con Escape.
-2. En Brasa Points pulsa el botón de registro con los campos vacíos. El primer campo recibe el foco y cada error se explica junto al control.
-3. Prueba con Ana Pérez, ana@example.com, Colombia, +57 300 555 0123 y La Clásica. Comprueba el mensaje de simulación.
-4. Cambia a Florida. Corrige el indicativo y el número con +1 305 555 0123. Repite el registro y pulsa Limpiar.
-5. Completa los cinco campos y pulsa Brasa Points y Contacto en la cabecera del registro. Ambos enlaces deben conservar los datos en la misma página.
-6. Prueba con `A----B` y `(30))5-(5550.123` en Florida. Deben aparecer dos errores y bloquearse el registro hasta corregirlos.
+1. Entra por la portada. Prueba los enlaces, el carrusel y los detalles de un plato con Enter y Escape. Abre el registro.
+2. Intenta enviar el formulario vacío. Deben mostrarse los errores y enfocarse el primer campo incorrecto.
+3. Usa Ana Pérez, ana@example.com, +57 300 123 4567, 20 de febrero de 1990, Colombia, Medellín, Brasaland Laureles y Recomendación. Comprueba que los términos son obligatorios y las ofertas están desmarcadas.
+4. Con los términos marcados, intenta registrar una fecha de nacimiento de hace diez años. Corrige la fecha y comprueba el mensaje de éxito simulado.
+5. Cambia a Estados Unidos. La ciudad y la sede anteriores se borran. Prueba Orlando, +1 305 123 4567 y deja la sede vacía. Comprueba que el registro también funciona.
+6. Marca Vegetariano y Sin gluten. Elige Sin restricciones y comprueba que se desmarcan las anteriores.
+7. Pulsa Brasa Points y Contacto en la cabecera del registro y comprueba que se conservan los datos. Pulsa Limpiar y verifica que ciudad y sede vuelven a estar desactivadas.
