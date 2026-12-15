@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registro en Brasa Points | Brasaland</title>
+  <meta name="description" content="Prueba el registro en Brasa Points, el programa de fidelidad de Brasaland.">
+  <link rel="icon" href="assets/llama.svg">
+  <link rel="preload" href="assets/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="site.js"></script>
+  <script defer src="validation.js"></script>
+</head>
+<body id="inicio" class="bg-paper text-ink [&_:focus-visible]:outline-3 [&_:focus-visible]:outline-offset-4 [&_:focus-visible]:outline-blue-500">
+  <a class="sr-only z-20 bg-white p-3 focus:not-sr-only focus:absolute" href="#contenido">Saltar al contenido</a>
+  <header class="relative z-10">
+    <div class="mx-auto w-[92%] sm:w-[88%] max-w-7xl flex min-h-18 items-center justify-between gap-2 lg:min-h-21">
+      <a class="flex items-center gap-1 font-logo text-[clamp(1.24rem,6.1vw,1.8rem)] tracking-tight sm:text-4xl" href="index.html" aria-label="Brasaland, inicio"><img src="assets/llama.svg" alt="" width="38" height="45" class="w-6 min-[370px]:w-7 sm:w-10">Brasaland</a>
+      <button id="toggle" type="button" class="order-last grid size-10 shrink-0 cursor-pointer place-items-center lg:hidden" aria-label="Navegación" aria-expanded="false" aria-controls="nav">
+        <svg aria-hidden="true" class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <nav id="nav" aria-label="Principal" class="absolute inset-x-0 top-full hidden flex-col gap-2 bg-paper px-[6%] pt-2 pb-5 font-bold shadow-lg lg:static lg:flex lg:flex-row  lg:p-0  lg:shadow-none lg:gap-10 lg:text-base">
+        <a href="index.html#inicio" class="py-2 hover:text-chile aria-[current]:text-chile">Inicio</a>
+        <a href="index.html#menu" class="py-2 hover:text-chile aria-[current]:text-chile">Menú</a>
+        <a href="index.html#historia" class="py-2 hover:text-chile aria-[current]:text-chile">Nuestra historia</a>
+        <a href="index.html#contacto" class="py-2 hover:text-chile aria-[current]:text-chile">Contacto</a>
+      </nav>
+      <a href="application.html" class="inline-flex min-h-12 items-center justify-center gap-2.5 rounded-full bg-chile px-6 font-bold text-white transition-colors hover:bg-red-800 max-sm:ml-auto max-sm:min-h-10 max-sm:gap-1.5 max-sm:px-3 max-sm:text-sm whitespace-nowrap max-[420px]:px-2.5 max-[420px]:text-xs max-[380px]:[&_svg]:hidden"><svg aria-hidden="true" class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18v4H3zM5 12v9h14v-9M12 8v13M12 8C2 9 4 1 8 3q2 0 4 5c10 1 8-7 4-5q-2 0-4 5"/></svg> Brasa Points</a>
+    </div>
+  </header>
+  <main id="contenido" class="mx-auto w-[88%] max-w-7xl grid items-start gap-8 py-8 lg:grid-cols-[.8fr_1.2fr] lg:gap-16 lg:py-14">
+    <section class="relative isolate overflow-hidden rounded-3xl bg-ink px-7 py-9 text-paper lg:min-h-[600px] lg:p-10" aria-labelledby="club">
+      <img src="assets/parrilla-movil.webp" alt="Hamburguesa doble de Brasaland" class="absolute inset-x-0 bottom-0 -z-20 hidden h-[62%] w-full object-cover lg:block" width="860" height="635">
+      <div aria-hidden="true" class="absolute inset-0 -z-10 bg-linear-to-b from-ink from-38% to-transparent to-64%"></div>
+      <p class="mb-3 font-extrabold tracking-widest text-orange-300 uppercase">Club Brasaland</p>
+      <h1 id="club" class="font-display text-5xl uppercase sm:text-6xl">Únete a <span class="text-flame">Brasa Points</span></h1>
+      <p class="mt-4 max-w-sm leading-relaxed">Suma sellos en tus visitas y descubre recompensas en tu restaurante favorito.</p>
+    </section>
+    <div>
+      <h2 class="font-display text-3xl uppercase">Tu registro</h2>
+      <p id="ayuda" class="mt-2 text-stone-700">Todos los campos son obligatorios. Esta demo valida tus datos sin enviarlos ni guardarlos.</p>
+      <form id="registro" class="mt-7 space-y-7" aria-describedby="ayuda" method="dialog">
+        <fieldset>
+          <legend class="mb-4 text-xl font-bold">Datos personales</legend>
+          <div class="grid gap-5 sm:grid-cols-2">
+            <div>
+                <label for="nombre" class="font-bold">Nombre completo</label>
+                <input id="nombre" name="nombre" required aria-describedby="nombre-error" class="mt-2 w-full rounded-xl border border-stone-400 bg-white px-4 py-3 font-normal text-ink focus:border-chile aria-invalid:border-red-700 aria-invalid:bg-red-50" type="text" autocomplete="name" maxlength="80" placeholder="Ana Restrepo">
+                <p class="mt-1 text-sm font-semibold text-red-800 empty:mt-0" id="nombre-error" aria-live="polite"></p>
+              </div>
+            <div>
+                <label for="email" class="font-bold">Correo electrónico</label>
+                <input id="email" name="email" required aria-describedby="email-error" class="mt-2 w-full rounded-xl border border-stone-400 bg-white px-4 py-3 font-normal text-ink focus:border-chile aria-invalid:border-red-700 aria-invalid:bg-red-50" type="email" autocomplete="email" maxlength="254" placeholder="ana@example.com">
+                <p class="mt-1 text-sm font-semibold text-red-800 empty:mt-0" id="email-error" aria-live="polite"></p>
+              </div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend class="mb-4 text-xl font-bold">Tu experiencia en Brasaland</legend>
+          <div class="grid gap-5 sm:grid-cols-2">
+            <div>
+                <label for="mercado" class="font-bold">¿Dónde nos visitas?</label>
+                <select id="mercado" name="mercado" required aria-describedby="mercado-error" class="mt-2 w-full rounded-xl border border-stone-400 bg-white px-4 py-3 font-normal text-ink focus:border-chile aria-invalid:border-red-700 aria-invalid:bg-red-50"><option value="">Elige una región</option><option value="CO">Colombia</option><option value="US-FL">Florida, EE. UU.</option></select>
+                <p class="mt-1 text-sm font-semibold text-red-800 empty:mt-0" id="mercado-error" aria-live="polite"></p>
+              </div>
+            <div>
+                <label for="telefono" class="font-bold">Teléfono</label>
+                <input id="telefono" name="telefono" required aria-describedby="telefono-error" class="mt-2 w-full rounded-xl border border-stone-400 bg-white px-4 py-3 font-normal text-ink focus:border-chile aria-invalid:border-red-700 aria-invalid:bg-red-50" type="tel" autocomplete="tel" maxlength="24" placeholder="10 dígitos">
+                <p class="mt-1 text-sm font-semibold text-red-800 empty:mt-0" id="telefono-error" aria-live="polite"></p>
+              </div>
+            <div class="sm:col-span-2">
+              <div>
+                <label for="preferencia" class="font-bold">¿Qué prefieres de la parrilla?</label>
+                <select id="preferencia" name="preferencia" required aria-describedby="preferencia-error" class="mt-2 w-full rounded-xl border border-stone-400 bg-white px-4 py-3 font-normal text-ink focus:border-chile aria-invalid:border-red-700 aria-invalid:bg-red-50"><option value="">Elige tu favorito</option><option value="clasica">La Clásica</option><option value="corte">Corte de la casa</option><option value="pollo">Pollo al carbón</option><option value="costillas">Costillas BBQ</option></select>
+                <p class="mt-1 text-sm font-semibold text-red-800 empty:mt-0" id="preferencia-error" aria-live="polite"></p>
+              </div>
+            </div>
+          </div>
+        </fieldset>
+        <div class="flex flex-wrap items-center gap-4">
+          <button type="submit" class="inline-flex min-h-12 items-center justify-center gap-2.5 rounded-full bg-chile px-6 font-bold text-white transition-colors hover:bg-red-800 cursor-pointer">Unirme a Brasa Points <svg aria-hidden="true" class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+          <button type="reset" class="min-h-11 cursor-pointer px-2 font-bold underline underline-offset-4 hover:text-chile">Limpiar</button>
+        </div>
+        <p role="status" id="resultado" class="rounded-xl bg-green-100 p-4 font-semibold text-green-950 empty:hidden"></p>
+      </form>
+      <noscript>Activa JavaScript para probar el registro.</noscript>
+    </div>
+  </main>
+  <footer id="contacto" class="bg-ink py-10 text-paper">
+    <div class="mx-auto w-[88%] max-w-7xl flex flex-wrap items-center justify-between gap-6">
+      <a class="flex items-center gap-1 font-logo text-[1.8rem] tracking-tight sm:text-4xl" href="index.html" aria-label="Brasaland, inicio"><img src="assets/llama.svg" alt="" width="38" height="45" class="w-8 sm:w-10">Brasaland</a>
+      <address class="not-italic">
+        <strong>Contacto</strong>
+        <p>Medellín, Colombia · Miami, Florida</p>
+        <a class="underline underline-offset-4" href="mailto:hola@brasaland.example">hola@brasaland.example</a>
+      </address>
+      <a class="inline-flex items-center gap-2 font-bold" href="#inicio">Volver arriba <svg aria-hidden="true" class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>

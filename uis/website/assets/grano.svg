@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240">
+  <filter id="grano">
+    <feTurbulence type="fractalNoise" baseFrequency=".38" numOctaves="3" stitchTiles="stitch"/>
+    <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 9 -1.65"/>
+  </filter>
+  <path fill="white" filter="url(#grano)" d="M0 0h240v240H0z"/>
+</svg>

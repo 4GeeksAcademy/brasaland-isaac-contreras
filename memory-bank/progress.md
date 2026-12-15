@@ -19,3 +19,10 @@
 3. Diseñar el primer flujo entre la API y el backoffice en la entrega correspondiente.
 
 [Flujo de trabajo](../AGENTS.md) · [Skill de revisión](../.agents/skills/revisar-propuesta-reposicion/SKILL.md)
+
+## Hito de fundamentos web
+
+- Se implementaron la [portada](../uis/website/index.html) y el [registro de Brasa Points](../uis/website/application.html) en la web pública.
+- El briefing no enumera campos ni IDs de local. La [guía del sitio](../uis/website/README.md) documenta los cinco campos propuestos y los contenidos de ejemplo pendientes de confirmación.
+- Se verificaron las reglas con Node, la navegación móvil, el carrusel y su diálogo, las dos regiones, el cambio de indicativo, los errores, el envío simulado y la limpieza en Chrome.
+- Lighthouse local en modo móvil registró 92 en rendimiento para la portada y 98 para el formulario. Ambas páginas obtuvieron 100 en accesibilidad, buenas prácticas y SEO.

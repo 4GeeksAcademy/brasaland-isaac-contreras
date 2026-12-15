@@ -14,3 +14,7 @@ Antes de agregar código, consulta el README del directorio correspondiente. El 
 La iteración inicial separará el cálculo de cantidades y costos de la explicación que genere el agente. Los formatos de los puntos de venta de ambos países, las unidades de compra, la vigencia del stock y la disponibilidad de recetas siguen pendientes de validación.
 
 [Guía de la plantilla](../README.es.md) · [Interfaces](../uis/README.md) · [Servicios](../services/README.md)
+
+## Web pública
+
+[El sitio de Brasaland](../uis/website/README.md) usa HTML semántico, Tailwind CSS 4 compilado y JavaScript sin frameworks. Se sirve desde `uis/website/` en el puerto 3000. El formulario valida en el navegador y simula el alta en Brasa Points. No hay persistencia ni conexión con el CRM.

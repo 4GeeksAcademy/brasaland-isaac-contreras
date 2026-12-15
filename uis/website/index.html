@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cocina a la brasa en Colombia y Florida | Brasaland</title>
+  <meta name="description" content="Descubre las hamburguesas y los cortes a la brasa de Brasaland. Desde Medellín en 2008 hasta 14 restaurantes en Colombia y Florida. Conoce Brasa Points.">
+  <link rel="icon" href="assets/llama.svg">
+  <link rel="preload" href="assets/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="site.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Brasaland",
+    "foundingDate": "2008",
+    "foundingLocation": {"@type": "City", "name": "Medellín"},
+    "areaServed": [{"@type": "Country", "name": "Colombia"}, {"@type": "State", "name": "Florida"}],
+    "description": "Cadena de 14 restaurantes de cocina a la brasa en Colombia y Florida."
+  }
+  </script>
+</head>
+<body id="inicio" class="bg-paper text-ink [&_:focus-visible]:outline-3 [&_:focus-visible]:outline-offset-4 [&_:focus-visible]:outline-blue-500">
+  <a class="sr-only z-20 bg-white p-3 focus:not-sr-only focus:absolute" href="#contenido">Saltar al contenido</a>
+  <header class="relative z-10">
+    <div class="mx-auto w-[92%] sm:w-[88%] max-w-7xl flex min-h-18 items-center justify-between gap-2 lg:min-h-21">
+      <a class="flex items-center gap-1 font-logo text-[clamp(1.24rem,6.1vw,1.8rem)] tracking-tight sm:text-4xl" href="index.html" aria-label="Brasaland, inicio"><img src="assets/llama.svg" alt="" width="38" height="45" class="w-6 min-[370px]:w-7 sm:w-10">Brasaland</a>
+      <button id="toggle" type="button" class="order-last grid size-10 shrink-0 cursor-pointer place-items-center lg:hidden" aria-label="Navegación" aria-expanded="false" aria-controls="nav">
+        <svg aria-hidden="true" class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <nav id="nav" aria-label="Principal" class="absolute inset-x-0 top-full hidden flex-col gap-2 bg-paper px-[6%] pt-2 pb-5 font-bold shadow-lg lg:static lg:flex lg:flex-row  lg:p-0  lg:shadow-none lg:gap-10 lg:text-base">
+        <a href="#inicio" class="py-2 hover:text-chile aria-[current]:text-chile" aria-current="page">Inicio</a>
+        <a href="#menu" class="py-2 hover:text-chile aria-[current]:text-chile">Menú</a>
+        <a href="#historia" class="py-2 hover:text-chile aria-[current]:text-chile">Nuestra historia</a>
+        <a href="#contacto" class="py-2 hover:text-chile aria-[current]:text-chile">Contacto</a>
+      </nav>
+      <a href="application.html" class="inline-flex min-h-12 items-center justify-center gap-2.5 rounded-full bg-chile px-6 font-bold text-white transition-colors hover:bg-red-800 max-sm:ml-auto max-sm:min-h-10 max-sm:gap-1.5 max-sm:px-3 max-sm:text-sm whitespace-nowrap max-[420px]:px-2.5 max-[420px]:text-xs max-[380px]:[&_svg]:hidden"><svg aria-hidden="true" class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18v4H3zM5 12v9h14v-9M12 8v13M12 8C2 9 4 1 8 3q2 0 4 5c10 1 8-7 4-5q-2 0-4 5"/></svg> Brasa Points</a>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="relative isolate overflow-hidden bg-[#0c0b0a] text-paper" aria-labelledby="portada">
+      <picture>
+        <source media="(max-width: 767px)" srcset="assets/parrilla-movil.webp">
+        <img src="assets/parrilla.webp" width="1920" height="818" alt="Hamburguesa doble con cheddar y tocineta frente al fuego de la parrilla" fetchpriority="high"
+          class="absolute inset-x-0 bottom-0 -z-10 h-[46%] w-full object-cover object-center md:h-full md:object-[55%_center]">
+      </picture>
+      <div class="absolute inset-0 -z-10 bg-linear-to-b from-[#0c0b0a] from-54% to-transparent to-62% md:bg-linear-to-r md:from-black/50 md:from-25% md:to-60%"></div>
+      <div class="mx-auto w-[88%] max-w-7xl relative flex flex-col items-start pt-10 pb-[min(83vw,26rem)] md:justify-center md:py-12 md:min-h-[max(480px,43vw)] lg:py-16">
+        <p class="flex items-center gap-3 text-xs font-extrabold tracking-[.2em] uppercase sm:text-sm">
+          <span aria-hidden="true" class="h-0.5 w-10 bg-flame"></span> Medellín · Desde 2008
+        </p>
+        <h1 id="portada" class="mt-5 font-display text-[clamp(3.4rem,15vw,5rem)] leading-[1.04] uppercase [mask-image:url(assets/grano.svg)] md:text-[clamp(4rem,7.65vw,7.25rem)]">
+          Puro sabor <span class="block text-flame">a la brasa</span>
+        </h1>
+        <p class="mt-5 max-w-md text-base leading-relaxed text-stone-100 md:w-[47%] lg:text-lg">Hamburguesas, cortes y pollo al carbón. El mismo sabor de casa en nuestros 14 restaurantes de Colombia y Florida.</p>
+        <div class="mt-7 flex flex-wrap gap-3 max-[360px]:text-sm sm:gap-4">
+          <a class="inline-flex min-h-12 items-center justify-center gap-2.5 rounded-full bg-chile px-6 font-bold text-white transition-colors hover:bg-red-800 max-sm:px-4 max-[360px]:px-3 sm:min-h-13 sm:px-7" href="#menu">Ver menú <svg aria-hidden="true" class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+          <a class="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-paper/80 px-4 max-[360px]:px-3 font-bold hover:bg-paper hover:text-ink sm:px-6" href="#locales"><svg aria-hidden="true" class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Zm-5 0a3 3 0 1 0-6 0 3 3 0 1 0 6 0Z"/></svg> Ver locales</a>
+        </div>
+        <img src="assets/sello.svg" alt="100% a la brasa" width="140" height="140" class="absolute right-0 bottom-6 w-22 rotate-12 drop-shadow-lg md:right-[-3%] md:bottom-[7%] md:w-[clamp(96px,9vw,145px)]">
+      </div>
+      <div aria-hidden="true" class="absolute inset-x-0 -bottom-px h-5 bg-[url(assets/borde.svg)]"></div>
+    </section>
+
+    <section id="menu" aria-labelledby="favoritos" class="mx-auto w-[88%] max-w-7xl py-10 lg:pt-13 lg:pb-18">
+      <div class="mb-7 flex items-center justify-between gap-3">
+        <h2 id="favoritos" class="relative font-display text-[clamp(1.7rem,4.2vw,3.75rem)] leading-tight uppercase">
+          Los favoritos
+          <svg aria-hidden="true" viewBox="0 0 40 40" class="absolute -top-2 -right-[.8em] w-[.72em] fill-chile"><path d="M3 25 6 2l6 2-6 21zm8 3L29 5l5 5-20 20zm6 6 22-9v7l-22 5z"/></svg>
+        </h2>
+        <div class="flex gap-2 sm:gap-3">
+          <button type="button" id="prev" class="grid size-11 shrink-0 cursor-pointer place-items-center rounded-full border border-current transition-colors hover:bg-ink hover:text-paper" aria-label="Plato anterior" aria-controls="platos"><svg aria-hidden="true" class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+          <button type="button" id="next" class="grid size-11 shrink-0 cursor-pointer place-items-center rounded-full border border-current transition-colors hover:bg-ink hover:text-paper" aria-label="Plato siguiente" aria-controls="platos"><svg aria-hidden="true" class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+        </div>
+      </div>
+      <ul id="platos" class="flex snap-x snap-mandatory gap-6 overflow-x-auto py-2 [scrollbar-width:none]">
+        <li class="w-full shrink-0 snap-start sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-3rem)/3)]">
+          <button type="button" class="group w-full focus-visible:-outline-offset-4! cursor-pointer rounded-2xl text-left" aria-haspopup="dialog" aria-label="Ver detalles de La Clásica">
+            <span class="block overflow-hidden rounded-2xl">
+              <img src="assets/clasica.webp" alt="Hamburguesa con queso cheddar, tocineta y pepinillos" width="760" height="504" loading="lazy" class="w-full motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-105">
+            </span>
+            <span class="mt-4 flex items-center justify-between gap-3 font-display text-2xl uppercase group-hover:text-chile">
+              <span>La Clásica</span> <svg aria-hidden="true" class="size-6 text-chile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg>
+            </span>
+          </button>
+          <p hidden>Carne de res a la brasa, queso cheddar, tocineta crujiente, pepinillos, tomate, lechuga y cebolla morada en pan brioche.</p>
+        </li>
+        <li class="w-full shrink-0 snap-start sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-3rem)/3)]">
+          <button type="button" class="group w-full focus-visible:-outline-offset-4! cursor-pointer rounded-2xl text-left" aria-haspopup="dialog" aria-label="Ver detalles de Corte de la casa">
+            <span class="block overflow-hidden rounded-2xl">
+              <img src="assets/corte.webp" alt="Corte de res en tiras con papas y chimichurri" width="760" height="504" loading="lazy" class="w-full motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-105">
+            </span>
+            <span class="mt-4 flex items-center justify-between gap-3 font-display text-2xl uppercase group-hover:text-chile">
+              <span>Corte de la casa</span> <svg aria-hidden="true" class="size-6 text-chile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg>
+            </span>
+          </button>
+          <p hidden>Res sellada sobre la parrilla y cortada en tiras. La servimos con papas doradas, sal gruesa y chimichurri.</p>
+        </li>
+        <li class="w-full shrink-0 snap-start sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-3rem)/3)]">
+          <button type="button" class="group w-full focus-visible:-outline-offset-4! cursor-pointer rounded-2xl text-left" aria-haspopup="dialog" aria-label="Ver detalles de Pollo al carbón">
+            <span class="block overflow-hidden rounded-2xl">
+              <img src="assets/pollo.webp" alt="Pollo dorado a la parrilla con mazorca y limón" width="760" height="504" loading="lazy" class="w-full motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-105">
+            </span>
+            <span class="mt-4 flex items-center justify-between gap-3 font-display text-2xl uppercase group-hover:text-chile">
+              <span>Pollo al carbón</span> <svg aria-hidden="true" class="size-6 text-chile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg>
+            </span>
+          </button>
+          <p hidden>Medio pollo al carbón, de piel dorada y carne jugosa. Acompañado de mazorca asada y limón para exprimir en la mesa.</p>
+        </li>
+        <li class="w-full shrink-0 snap-start sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-3rem)/3)]">
+          <button type="button" class="group w-full focus-visible:-outline-offset-4! cursor-pointer rounded-2xl text-left" aria-haspopup="dialog" aria-label="Ver detalles de Costillas BBQ">
+            <span class="block overflow-hidden rounded-2xl">
+              <img src="assets/costillas.webp" alt="Costillas de cerdo glaseadas con salsa barbacoa" width="760" height="504" loading="lazy" class="w-full motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-105">
+            </span>
+            <span class="mt-4 flex items-center justify-between gap-3 font-display text-2xl uppercase group-hover:text-chile">
+              <span>Costillas BBQ</span> <svg aria-hidden="true" class="size-6 text-chile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg>
+            </span>
+          </button>
+          <p hidden>Costillas de cerdo cocidas lentamente y terminadas a fuego vivo con un glaseado de salsa BBQ.</p>
+        </li>
+      </ul>
+      <dialog id="detalle" aria-labelledby="nombre-plato" class="fixed inset-0 m-auto w-[90%] max-w-md rounded-2xl bg-paper text-ink backdrop:bg-black/75">
+        <form method="dialog" class="absolute top-4 right-4"><button class="grid size-11 shrink-0 cursor-pointer place-items-center rounded-full border border-current transition-colors hover:bg-ink hover:text-paper bg-paper" aria-label="Cerrar"><svg aria-hidden="true" class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M5 19 19 5"/></svg></button></form>
+        <img alt="" width="760" height="504">
+        <div class="p-6">
+          <h3 id="nombre-plato" class="font-display text-3xl uppercase"></h3>
+          <p class="mt-3 leading-relaxed"></p>
+        </div>
+      </dialog>
+    </section>
+
+    <section id="historia" class="bg-[#f5e8d1] py-16" aria-labelledby="origen">
+      <div class="mx-auto w-[88%] max-w-7xl grid items-center gap-10 md:grid-cols-2">
+        <div>
+          <h2 id="origen" class="font-display text-4xl uppercase sm:text-5xl">De Medellín a Miami</h2>
+          <p class="mt-5 max-w-lg text-lg leading-relaxed">En 2008 encendimos la primera parrilla en un pequeño restaurante familiar de Medellín. Hoy, en cada una de nuestras 14 cocinas, seguimos las mismas recetas y te recibimos con la calidez de aquella primera mesa.</p>
+        </div>
+        <div id="locales" class="border-chile pl-5 border-l-4 sm:pl-9">
+          <h3 class="font-display text-3xl uppercase">Nuestros locales</h3>
+          <p class="my-3">Encuentra el restaurante más cercano en el mapa.</p>
+          <div class="flex flex-wrap gap-4">
+            <a class="flex items-center gap-2 font-bold underline underline-offset-4" href="https://www.google.com/maps/search/Brasaland+Colombia/"><svg aria-hidden="true" class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Zm-5 0a3 3 0 1 0-6 0 3 3 0 1 0 6 0Z"/></svg> Colombia</a>
+            <a class="flex items-center gap-2 font-bold underline underline-offset-4" href="https://www.google.com/maps/search/Brasaland+Florida+USA/"><svg aria-hidden="true" class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Zm-5 0a3 3 0 1 0-6 0 3 3 0 1 0 6 0Z"/></svg> Florida, EE. UU.</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="bg-chile py-14 text-center text-paper" aria-labelledby="club">
+      <h2 id="club" class="font-display text-5xl uppercase">Brasa Points</h2>
+      <p class="mx-auto mt-4 max-w-lg px-5 text-lg">Suma sellos en cada visita y disfruta de recompensas en tus platos favoritos.</p>
+      <a href="application.html" class="mt-6 inline-flex items-center gap-3 rounded-full bg-paper px-6 py-3 font-bold text-ink hover:bg-ink hover:text-paper">Unirme a Brasa Points <svg aria-hidden="true" class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+    </section>
+  </main>
+  <footer id="contacto" class="bg-ink py-10 text-paper">
+    <div class="mx-auto w-[88%] max-w-7xl flex flex-wrap items-center justify-between gap-6">
+      <a class="flex items-center gap-1 font-logo text-[1.8rem] tracking-tight sm:text-4xl" href="index.html" aria-label="Brasaland, inicio"><img src="assets/llama.svg" alt="" width="38" height="45" class="w-8 sm:w-10">Brasaland</a>
+      <address class="not-italic">
+        <strong>Contacto</strong>
+        <p>Medellín, Colombia · Miami, Florida</p>
+        <a class="underline underline-offset-4" href="mailto:hola@brasaland.example">hola@brasaland.example</a>
+      </address>
+      <a class="inline-flex items-center gap-2 font-bold" href="#inicio">Volver arriba <svg aria-hidden="true" class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>

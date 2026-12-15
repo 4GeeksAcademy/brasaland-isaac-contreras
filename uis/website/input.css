@@ -1,0 +1,29 @@
+@import "tailwindcss" source(none);
+@source "./*.html";
+@source "./*.js";
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("assets/dm-sans-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: Anton;
+  src: url("assets/anton-latin-400-normal.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lilita One";
+  src: url("assets/lilita-one-latin-400-normal.woff2") format("woff2");
+  font-display: swap;
+}
+@theme {
+  --font-sans: "DM Sans", sans-serif;
+  --font-display: Anton, Impact, sans-serif;
+  --font-logo: "Lilita One", sans-serif;
+  --color-paper: #fff7e8;
+  --color-ink: #261914;
+  --color-chile: #cf3419;
+  --color-flame: #ff5b27;
+}
